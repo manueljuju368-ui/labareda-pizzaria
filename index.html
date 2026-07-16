@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labareda Pizzaria | Cardápio Digital e Pedidos em Novo Hamburgo</title>
+    <meta
+      name="description"
+      content="Escolha sua pizza, personalize seus sabores e faça seu pedido pelo WhatsApp da Labareda Pizzaria, em Novo Hamburgo."
+    >
+    <meta name="theme-color" content="#111111">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Labareda Pizzaria | Cardápio Digital">
+    <meta
+      property="og:description"
+      content="Pizzas salgadas e doces, bordas recheadas e pedidos pelo WhatsApp em Novo Hamburgo."
+    >
+    <meta property="og:image" content="assets/pizza-hero.jpg">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="assets/pizza-hero.jpg">
+    <link rel="stylesheet" href="style.css?v=11">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Labareda Pizzaria",
+        "servesCuisine": "Pizza",
+        "telephone": "+55 51 99620-7439",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Guia Lopes, 3672",
+          "addressLocality": "Novo Hamburgo",
+          "addressRegion": "RS",
+          "addressCountry": "BR"
+        },
+        "openingHours": "Tu-Su 19:00-23:00",
+        "url": "index.html",
+        "sameAs": ["https://www.instagram.com/labareda_pizza"]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header" data-site-header>
+      <a class="brand" href="index.html" aria-label="Labareda Pizzaria">
+        <span class="brand__logo">
+          <img src="assets/logo-labareda-redonda.png" alt="Labareda Pizzaria" width="512" height="512">
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" data-site-nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="#contato">Contato</a>
+        <a class="nav-whatsapp" href="https://wa.me/5551996207439" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="hero__image" src="assets/pizza-hero.jpg" alt="Pizza artesanal saindo do forno" width="1536" height="1024">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <p class="eyebrow">Labareda Pizzaria em Novo Hamburgo</p>
+          <h1>Sua noite pede uma Labareda</h1>
+          <p class="hero__text">
+            Pizzas salgadas e doces, sabores variados e bordas recheadas para deixar seu pedido ainda melhor.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="cardapio.html">Ver cardápio</a>
+            <a class="button button--ghost" href="https://wa.me/5551996207439" target="_blank" rel="noopener">
+              Pedir pelo WhatsApp
+            </a>
+          </div>
+          <p class="service-note">Também estamos no 99Food.</p>
+        </div>
+      </section>
+
+      <section class="quick-links" aria-label="Categorias principais">
+        <div class="container quick-links__grid">
+          <a href="cardapio.html#pizzas-salgadas" class="feature-card">
+            <img class="feature-card__image" src="assets/pizza-salgada.jpg" alt="Pizza salgada da Labareda" width="1024" height="1024" loading="lazy">
+            <span class="feature-card__body">
+              <span class="feature-card__mark"></span>
+              <strong>Pizzas salgadas</strong>
+              <small>Grandes e pequenas com até 3 sabores.</small>
+            </span>
+          </a>
+          <a href="cardapio.html#pizzas-doces" class="feature-card">
+            <img class="feature-card__image" src="assets/pizza-doce.jpg" alt="Pizza doce com chocolate e morango" width="1024" height="1024" loading="lazy">
+            <span class="feature-card__body">
+              <span class="feature-card__mark feature-card__mark--yellow"></span>
+              <strong>Pizzas doces</strong>
+              <small>Chocolate, frutas e combinações especiais.</small>
+            </span>
+          </a>
+          <a href="cardapio.html#bordas" class="feature-card">
+            <img class="feature-card__image" src="assets/pizza-salgada.jpg" alt="Pizza com borda recheada" width="1024" height="1024" loading="lazy">
+            <span class="feature-card__body">
+              <span class="feature-card__mark feature-card__mark--red"></span>
+              <strong>Bordas recheadas</strong>
+              <small>Catupiry, cheddar e opções doces.</small>
+            </span>
+          </a>
+          <a href="cardapio.html#bebidas" class="feature-card">
+            <img class="feature-card__image" src="assets/pizza-hero.jpg" alt="Pizza pronta para pedido" width="1536" height="1024" loading="lazy">
+            <span class="feature-card__body">
+              <span class="feature-card__mark feature-card__mark--gray"></span>
+              <strong>Entrega</strong>
+              <small>Finalize o pedido direto pelo WhatsApp.</small>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="menu-preview section-band">
+        <div class="container split-layout">
+          <div>
+            <p class="eyebrow">Cardápio digital</p>
+            <h2>Monte sua pizza sem complicação</h2>
+            <p>
+              Escolha o tamanho, combine os sabores permitidos, selecione a borda, inclua bebidas e envie tudo pronto
+              para a equipe da Labareda.
+            </p>
+            <a class="button button--primary" href="cardapio.html">Acessar cardápio</a>
+          </div>
+          <div class="preview-stack">
+            <article class="mini-product">
+              <img src="assets/pizza-salgada.jpg" alt="Pizza salgada com calabresa, bacon e cebola" width="1024" height="1024">
+              <div>
+                <strong>Pizza grande salgada</strong>
+                <span>35cm, 12 fatias, até 3 sabores</span>
+              </div>
+            </article>
+            <article class="mini-product">
+              <img src="assets/pizza-doce.jpg" alt="Pizza doce com chocolate, morango e chocolate branco" width="1024" height="1024">
+              <div>
+                <strong>Pizza doce</strong>
+                <span>Compartilhe uma sobremesa caprichada</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-call">
+        <div class="container final-call__inner">
+          <p class="eyebrow">Pronto para pedir?</p>
+          <h2>Escolha sua combinacao favorita agora</h2>
+          <a class="button button--primary" href="cardapio.html">Ver cardápio completo</a>
+        </div>
+      </section>
+
+      <section class="contact section-band" id="contato">
+        <div class="container contact__grid">
+          <div>
+            <p class="eyebrow">Contato</p>
+            <h2>Labareda Pizzaria</h2>
+            <p>Atendimento de terça-feira a domingo, das 19h às 23h.</p>
+          </div>
+          <address class="contact-list">
+            <a href="https://wa.me/5551996207439" target="_blank" rel="noopener">(51) 99620-7439</a>
+            <a href="https://www.instagram.com/labareda_pizza" target="_blank" rel="noopener">@labareda_pizza</a>
+            <span>Rua Guia Lopes, 3672</span>
+            <span>Bairro Rondônia, Novo Hamburgo - RS</span>
+          </address>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>Labareda Pizzaria</span>
+        <a href="cardapio.html">Cardápio digital</a>
+      </div>
+    </footer>
+
+    <script src="script.js?v=5"></script>
+  </body>
+</html>

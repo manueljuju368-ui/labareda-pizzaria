@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Labareda Pizzaria</title>
+    <meta
+      name="description"
+      content="Monte sua pizza, escolha sabores, bordas, bebidas e finalize o pedido pelo WhatsApp da Labareda Pizzaria."
+    >
+    <meta name="theme-color" content="#111111">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cardápio Digital da Labareda Pizzaria">
+    <meta property="og:description" content="Personalize sua pizza e envie o pedido pelo WhatsApp.">
+    <meta property="og:image" content="assets/pizza-salgada.jpg">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css?v=11">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Labareda Pizzaria",
+        "servesCuisine": "Pizza",
+        "telephone": "+55 51 99620-7439",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Guia Lopes, 3672",
+          "addressLocality": "Novo Hamburgo",
+          "addressRegion": "RS",
+          "addressCountry": "BR"
+        },
+        "openingHours": "Tu-Su 19:00-23:00",
+        "url": "cardapio.html",
+        "sameAs": ["https://www.instagram.com/labareda_pizza"]
+      }
+    </script>
+  </head>
+  <body class="menu-page">
+    <header class="site-header" data-site-header>
+      <a class="brand" href="index.html" aria-label="Labareda Pizzaria">
+        <span class="brand__logo">
+          <img src="assets/logo-labareda-redonda.png" alt="Labareda Pizzaria" width="512" height="512">
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" data-site-nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="index.html#contato">Contato</a>
+        <a class="nav-whatsapp" href="https://wa.me/5551996207439" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </header>
+
+    <main class="menu-shell">
+      <section class="menu-hero">
+        <div class="container menu-hero__inner">
+          <div>
+            <p class="eyebrow">Cardápio digital</p>
+            <h1>Monte seu pedido</h1>
+            <p>Escolha a pizza, combine os sabores permitidos, adicione borda e finalize pelo WhatsApp.</p>
+          </div>
+          <button class="cart-pill" type="button" data-cart-open>
+            <span>Carrinho</span>
+            <strong data-cart-count>0</strong>
+          </button>
+        </div>
+      </section>
+
+      <nav class="category-tabs" aria-label="Filtros do cardápio">
+        <div class="container category-tabs__scroll">
+          <button class="category-chip is-active" type="button" data-filter="all">Tudo</button>
+          <button class="category-chip" type="button" data-filter="savory">Pizzas Salgadas</button>
+          <button class="category-chip" type="button" data-filter="sweet">Pizzas Doces</button>
+          <button class="category-chip" type="button" data-filter="edges">Bordas</button>
+          <button class="category-chip" type="button" data-filter="drinks">Bebidas</button>
+        </div>
+      </nav>
+
+      <section class="container catalog" aria-live="polite">
+        <div class="catalog-section" id="pizzas-salgadas" data-section="savory">
+          <div class="section-heading">
+            <p class="eyebrow">Pizzas Salgadas</p>
+            <h2>Escolha o tamanho</h2>
+          </div>
+          <div class="product-grid" data-product-list="savory"></div>
+        </div>
+
+        <div class="catalog-section" id="pizzas-doces" data-section="sweet">
+          <div class="section-heading">
+            <p class="eyebrow">Pizzas Doces</p>
+            <h2>Para compartilhar</h2>
+          </div>
+          <div class="product-grid" data-product-list="sweet"></div>
+        </div>
+
+        <div class="catalog-section" id="bordas" data-section="edges">
+          <div class="section-heading">
+            <p class="eyebrow">Bordas</p>
+            <h2>Uma borda por pizza</h2>
+          </div>
+          <div class="edge-grid" data-edge-list></div>
+        </div>
+
+        <div class="catalog-section" id="bebidas" data-section="drinks">
+          <div class="section-heading">
+            <p class="eyebrow">Bebidas</p>
+            <h2>Adicione ao pedido</h2>
+          </div>
+          <div class="drink-grid" data-drink-list></div>
+        </div>
+      </section>
+    </main>
+
+    <button class="mobile-cart-button" type="button" data-cart-open hidden>
+      <span>Ver carrinho</span>
+      <strong data-cart-total-short>R$ 0,00</strong>
+    </button>
+
+    <dialog class="product-dialog" data-product-dialog aria-label="Personalizar pizza">
+      <div class="dialog-shell">
+        <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar">x</button>
+        <div class="product-customizer">
+          <img data-modal-image src="assets/pizza-salgada.jpg" alt="" width="1024" height="1024">
+          <div class="customizer-body">
+            <p class="eyebrow" data-modal-kicker>Pizza</p>
+            <h2 data-modal-title>Pizza</h2>
+            <p class="muted" data-modal-description></p>
+
+            <div class="product-meta">
+              <span data-modal-size></span>
+              <span data-modal-slices></span>
+              <strong data-modal-price></strong>
+            </div>
+
+            <fieldset class="option-group">
+              <legend>
+                <span>Sabores</span>
+                <small data-flavor-rule></small>
+              </legend>
+              <div class="flavor-list" data-flavor-list></div>
+              <p class="form-help" data-flavor-feedback></p>
+            </fieldset>
+
+            <fieldset class="option-group">
+              <legend>
+                <span>Borda</span>
+                <small>Escolha uma opção</small>
+              </legend>
+              <div class="edge-options" data-modal-edge-options></div>
+            </fieldset>
+
+            <fieldset class="option-group">
+              <legend>
+                <span>Bebidas</span>
+                <small>Opcional</small>
+              </legend>
+              <p class="option-note">Se quiser, adicione refrigerante junto com a pizza. Não é obrigatório.</p>
+              <div class="modal-drink-options" data-modal-drink-options></div>
+            </fieldset>
+
+            <label class="field">
+              <span>Observações</span>
+              <textarea data-modal-notes rows="3" placeholder="Ex.: sem cebola, caprichar no orégano"></textarea>
+            </label>
+
+            <div class="quantity-row">
+              <div class="stepper" role="group" aria-label="Quantidade">
+                <button type="button" data-modal-qty-minus>-</button>
+                <strong data-modal-qty>1</strong>
+                <button type="button" data-modal-qty-plus>+</button>
+              </div>
+              <strong class="modal-total" data-modal-total>R$ 0,00</strong>
+            </div>
+
+            <button class="button button--primary button--full" type="button" data-add-pizza>
+              Adicionar ao carrinho
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <aside class="cart-drawer" data-cart-drawer inert>
+      <div class="cart-drawer__panel">
+        <div class="cart-header">
+          <div>
+            <p class="eyebrow">Seu pedido</p>
+            <h2>Carrinho</h2>
+          </div>
+          <button class="dialog-close" type="button" data-cart-close aria-label="Fechar carrinho">x</button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-summary">
+          <p data-cart-pending-note hidden>Alguns itens estão com preço a confirmar.</p>
+          <div>
+            <span>Total</span>
+            <strong data-cart-total>R$ 0,00</strong>
+          </div>
+          <button class="text-button text-button--full" type="button" data-clear-cart>
+            Limpar carrinho
+          </button>
+          <button class="button button--primary button--full" type="button" data-checkout-open>
+            Finalizar pelo WhatsApp
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <dialog class="checkout-dialog" data-checkout-dialog aria-label="Dados do cliente">
+      <form class="checkout-form" data-checkout-form>
+        <button class="dialog-close" type="button" data-checkout-close aria-label="Fechar">x</button>
+        <p class="eyebrow">Finalização</p>
+        <h2>Dados do cliente</h2>
+        <label class="field">
+          <span>Nome</span>
+          <input type="text" name="customerName" required autocomplete="name">
+        </label>
+        <fieldset class="option-group option-group--compact">
+          <legend>
+            <span>Entrega ou retirada</span>
+          </legend>
+          <div class="inline-options">
+            <label><input type="radio" name="fulfillment" value="Retirada" checked> Retirada</label>
+            <label><input type="radio" name="fulfillment" value="Entrega"> Entrega</label>
+          </div>
+        </fieldset>
+        <label class="field" data-address-field hidden>
+          <span>Endereço</span>
+          <textarea name="address" rows="2" placeholder="Rua, numero, bairro e complemento"></textarea>
+        </label>
+        <fieldset class="option-group option-group--compact">
+          <legend><span>Forma de pagamento</span></legend>
+          <div class="inline-options">
+            <label><input type="radio" name="payment" value="Pix" checked> Pix</label>
+            <label><input type="radio" name="payment" value="Dinheiro"> Dinheiro</label>
+            <label><input type="radio" name="payment" value="Cartão de débito"> Cartão de débito</label>
+            <label><input type="radio" name="payment" value="Cartão de crédito"> Cartão de crédito</label>
+          </div>
+        </fieldset>
+        <label class="field" data-change-field hidden>
+          <span>Troco para quanto?</span>
+          <input type="text" name="changeFor" inputmode="decimal" placeholder="Ex.: R$ 100,00">
+        </label>
+        <label class="field">
+          <span>Observações gerais</span>
+          <textarea name="generalNotes" rows="3" placeholder="Ex.: interfone, ponto de referencia"></textarea>
+        </label>
+        <button class="button button--primary button--full" type="submit">Enviar pedido no WhatsApp</button>
+      </form>
+    </dialog>
+
+    <script src="cardapio-data.js?v=5"></script>
+    <script src="script.js?v=5"></script>
+  </body>
+</html>
