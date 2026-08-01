@@ -16,9 +16,10 @@
       content="Pizzas salgadas e doces, bordas recheadas e pedidos pelo WhatsApp em Novo Hamburgo."
     >
     <meta property="og:image" content="assets/pizza-hero.jpg">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml" sizes="any">
+    <link rel="apple-touch-icon" href="assets/logo-labareda-redonda.png">
     <link rel="preload" as="image" href="assets/pizza-hero.jpg">
-    <link rel="stylesheet" href="style.css?v=11">
+    <link rel="stylesheet" href="style.css?v=13">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -35,15 +36,19 @@
         },
         "openingHours": "Tu-Su 19:00-23:00",
         "url": "index.html",
-        "sameAs": ["https://www.instagram.com/labareda_pizza"]
+        "sameAs": ["https://www.instagram.com/laba_redapizzaria/"]
       }
     </script>
   </head>
   <body>
     <header class="site-header" data-site-header>
       <a class="brand" href="index.html" aria-label="Labareda Pizzaria">
-        <span class="brand__logo">
-          <img src="assets/logo-labareda-redonda.png" alt="Labareda Pizzaria" width="512" height="512">
+        <span class="brand__logo" aria-hidden="true">
+          <img src="assets/logo-labareda-redonda.png" alt="" width="512" height="512">
+        </span>
+        <span class="brand__copy" aria-hidden="true">
+          <strong>Labareda</strong>
+          <small>Pizzaria artesanal</small>
         </span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-label="Abrir menu">
@@ -149,7 +154,7 @@
       <section class="final-call">
         <div class="container final-call__inner">
           <p class="eyebrow">Pronto para pedir?</p>
-          <h2>Escolha sua combinacao favorita agora</h2>
+          <h2>Escolha sua combinação favorita agora</h2>
           <a class="button button--primary" href="cardapio.html">Ver cardápio completo</a>
         </div>
       </section>
@@ -163,7 +168,7 @@
           </div>
           <address class="contact-list">
             <a href="https://wa.me/5551996207439" target="_blank" rel="noopener">(51) 99620-7439</a>
-            <a href="https://www.instagram.com/labareda_pizza" target="_blank" rel="noopener">@labareda_pizza</a>
+            <a href="https://www.instagram.com/laba_redapizzaria/" target="_blank" rel="noopener">@laba_redapizzaria</a>
             <span>Rua Guia Lopes, 3672</span>
             <span>Bairro Rondônia, Novo Hamburgo - RS</span>
           </address>
@@ -172,9 +177,26 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <span>Labareda Pizzaria</span>
-        <a href="cardapio.html">Cardápio digital</a>
+      <div class="container site-footer__main">
+        <a class="footer-brand" href="index.html" aria-label="Página inicial da Labareda Pizzaria">
+          <img src="assets/logo-labareda-redonda.png" alt="" width="512" height="512" loading="lazy">
+          <span>
+            <strong>Labareda Pizzaria</strong>
+            <small>Pizza artesanal em Novo Hamburgo</small>
+          </span>
+        </a>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="cardapio.html">Cardápio</a>
+          <a href="https://www.instagram.com/laba_redapizzaria/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/5551996207439" target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+      </div>
+      <div class="container site-footer__credits">
+        <span>© 2026 <strong>Labareda Pizzaria</strong>. Todos os direitos reservados.</span>
+        <span class="company-credit">
+          <span>Empresa e marca</span>
+          <strong>Labareda Pizzaria</strong>
+        </span>
       </div>
     </footer>
 

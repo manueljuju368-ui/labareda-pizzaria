@@ -3,7 +3,7 @@ window.LABAREDA_MENU = {
     name: "Labareda Pizzaria",
     whatsapp: "5551996207439",
     phoneLabel: "(51) 99620-7439",
-    instagram: "@labareda_pizza",
+    instagram: "@laba_redapizzaria",
     address: "Rua Guia Lopes, 3672 - Bairro Rondônia - Novo Hamburgo - RS",
     hours: "Terça-feira a domingo, das 19h às 23h"
   },
